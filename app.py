@@ -1,4 +1,12 @@
 import streamlit as st
+import sklearn
+import numpy as np
+import sys
+
+st.write("Python Version:", sys.version)
+st.write("Scikit-learn Version:", sklearn.__version__)
+st.write("NumPy Version:", np.__version__)
+import streamlit as st
 import joblib
 import pandas as pd
 import numpy as np
